@@ -1,9 +1,9 @@
 import { Link } from "react-router-dom";
-import useFetch from "../hooks/useFetch"; // <-- TO‘G‘RI IMPORT
+import useFetch from "../hooks/useFetch"; 
 import { PulseLoader } from "react-spinners";
 
 function Home() {
-  const { data, loading } = useFetch(); // <-- TO‘G‘RI CHAQRILDI
+  const { data, loading } = useFetch(); 
 
   if (loading) {
     return (
